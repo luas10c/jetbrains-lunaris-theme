@@ -1,0 +1,23 @@
+# Ignore Gradle project-specific cache directory
+.gradle
+
+# Ignore Gradle build output directory
+build
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.intellijPlatform
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+
+# Java
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar

@@ -1,0 +1,14 @@
+<idea-plugin>
+    <id>com.lunaris.theme</id>
+    <name>Lunaris Theme</name>
+    <version>0.0.1</version>
+    <vendor>Lunaris</vendor>
+
+    <description>A perfect theme for your codes, clarity meets creativity</description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="com.lunaris.theme.dark" path="/themes/lunaris.theme.json" />
+    </extensions>
+</idea-plugin>
